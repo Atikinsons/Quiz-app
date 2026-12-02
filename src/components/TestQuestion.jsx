@@ -1,4 +1,5 @@
-import React, { Component } from 'react'
+import React, { Component } from 'react';
+import style from "../styles/components/TestQuestion.module.scss"
 
 export default class TestQuestion extends Component {
   render() {

@@ -1,9 +1,10 @@
 import React, { Component } from 'react'
+import style from "../styles/components/Footer.module.scss";
 
 export default class Footer extends Component {
   render() {
     return (
-      <footer>&copy; Robocode {new Date().getFullYear() +1}</footer>
+      <footer className={style.footer}>&copy; Robocode {new Date().getFullYear() +1}</footer>
     )
   }
 }

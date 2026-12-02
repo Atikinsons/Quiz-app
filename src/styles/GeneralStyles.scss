@@ -1,11 +1,8 @@
 @use "./base/colors" as c;
 @use "./base/font" as f;
+@use "./base/cleardefault";
 
-*{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+
 
 #root {
   display: flex;
@@ -19,27 +16,7 @@ main {
   flex-grow: 1;
 }
 
-header {
-  background-color: c.$deep-space-blue;
-  font-family: f.$title;
-  color: white;
-  padding: 1rem;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 0.5rem;
-}
 
-header img {
-  height:2rem;
-}
-
-footer {
-  text-align: center;
-  background-color: black;
-  padding: 1rem;
-  color: white;
-}
 
 .question {
   max-width: 400px;
