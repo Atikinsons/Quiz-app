@@ -1,12 +1,13 @@
 import React, { Component } from 'react'
+import style from "../styles/components/StartQuiz.module.scss"
 
 export default class StartQuiz extends Component {
   render() {
     return (
-      <div>
-        <h1>{this.proops.name}</h1>
-        <p>{this.proops.desciption}</p>
-        <button>Start</button>
+      <div className={style.wrapper}>
+        <h1>{this.props.name}</h1>
+        <p>{this.props.desciption}</p>
+        <button onClick={this.props.start}>Start</button>
       </div>
     )
   }
